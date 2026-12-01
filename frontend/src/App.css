@@ -1,0 +1,42 @@
+html, 
+body,
+#root{
+  min-height:100vh;
+  margin:0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #cad0d5 !important;
+  color: #1e293b;
+  margin: 0;
+}
+.nav-link {
+  font-size: 20px !important;
+}
+
+.sidebar{
+  background: linear-gradient(180deg, #10162d, #172d4a);
+  width: 200px;
+  flex-shrink: 0;
+}
+
+@media(max-width:768px){
+  .sidebar{
+    width:150px;
+    padding:12px !important;
+  }
+  .nav-link{
+    font-size:16px !important;
+  }
+  .main-content{
+    padding:12px !important;
+  }
+}
+.dropdown-item:active,
+.dropdown-item:focus {
+  background-color: #ff813d !important;
+  color: white !important;
+}
+
+
