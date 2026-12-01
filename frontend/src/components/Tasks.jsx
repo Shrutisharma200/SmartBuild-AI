@@ -12,7 +12,7 @@ export default function Tasks({ filterStatus = 'All' }) {
 
   // 2. Get Tasks
   useEffect(() => {
-    fetch('http://localhost:3000/api/task', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/task', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -71,7 +71,7 @@ export default function Tasks({ filterStatus = 'All' }) {
     try {
       if (editIndex !== null) {
         const response = await fetch(
-          `http://localhost:3000/api/task/${tasks[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/task/${tasks[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -96,7 +96,7 @@ export default function Tasks({ filterStatus = 'All' }) {
         setTasks(updatedTasks)
 
       } else {
-        const response = await fetch('http://localhost:3000/api/task', {
+        const response = await fetch('https://smartbuild-ai-backend.onrender.com/api/task', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -131,7 +131,7 @@ export default function Tasks({ filterStatus = 'All' }) {
 
     try {
       const response = await fetch(
-        `http://localhost:3000/api/task/${task._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/task/${task._id}`,
         {
           method: 'DELETE',
           headers: {
@@ -172,7 +172,7 @@ export default function Tasks({ filterStatus = 'All' }) {
 
     try {
       const response = await fetch(
-        `http://localhost:3000/api/task/${task._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/task/${task._id}`,
         {
           method: 'PUT',
           headers: {

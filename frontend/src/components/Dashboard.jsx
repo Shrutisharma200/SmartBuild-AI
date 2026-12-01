@@ -28,28 +28,28 @@ export default function Dashboard({
   useEffect(() => {
     const token = localStorage.getItem('token')
 
-    fetch('http://localhost:3000/api/workers', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/workers', {
       headers: { Authorization: `Bearer ${token}` }
     })
       .then(res => res.json())
       .then(data => setWorkers(data.workers || []))
       .catch(err => console.log(err))
 
-    fetch('http://localhost:3000/api/task', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/task', {
       headers: { Authorization: `Bearer ${token}` }
     })
       .then(res => res.json())
       .then(data => setTasks(data.tasks || []))
       .catch(err => console.log(err))
 
-    fetch('http://localhost:3000/api/expenses', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/expenses', {
       headers: { Authorization: `Bearer ${token}` }
     })
       .then(res => res.json())
       .then(data => setExpenses(data.expenses || []))
       .catch(err => console.log(err))
 
-    fetch('http://localhost:3000/api/materials', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/materials', {
       headers: { Authorization: `Bearer ${token}` }
     })
       .then(res => res.json())

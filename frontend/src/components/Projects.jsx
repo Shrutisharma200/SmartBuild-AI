@@ -14,7 +14,7 @@ export default function Projects({ setActivePage }) {
 
   // 2. Get Projects
   useEffect(() => {
-    fetch('http://localhost:3000/api/projects', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/projects', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -92,7 +92,7 @@ export default function Projects({ setActivePage }) {
     try {
       if (editIndex !== null) {
         const response = await fetch(
-          `http://localhost:3000/api/projects/${projects[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/projects/${projects[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -115,7 +115,7 @@ export default function Projects({ setActivePage }) {
         setProjects(updatedProjects)
 
       } else {
-        const response = await fetch('http://localhost:3000/api/projects', {
+        const response = await fetch('https://smartbuild-ai-backend.onrender.com/api/projects', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -146,7 +146,7 @@ export default function Projects({ setActivePage }) {
   const handleDeleteProject = async (index) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/projects/${projects[index]._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/projects/${projects[index]._id}`,
         {
           method: 'DELETE',
           headers: {

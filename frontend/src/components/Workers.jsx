@@ -17,7 +17,7 @@ export default function Workers() {
 
   // 2. Get Workers
   useEffect(() => {
-    fetch('http://localhost:3000/api/workers', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/workers', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -78,7 +78,7 @@ export default function Workers() {
       if (editIndex !== null) {
 
         const response = await fetch(
-          `http://localhost:3000/api/workers/${workers[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/workers/${workers[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -101,7 +101,7 @@ export default function Workers() {
 
       } else {
 
-        const response = await fetch('http://localhost:3000/api/workers', {
+        const response = await fetch('https://smartbuild-ai-backend.onrender.com/api/workers', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -131,7 +131,7 @@ export default function Workers() {
   const handleDelete = async (index) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/workers/${workers[index]._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/workers/${workers[index]._id}`,
         {
           method: 'DELETE',
           headers: {

@@ -52,7 +52,7 @@ function App() {
   useEffect(() => {
     if (!isLoggedIn) return
 
-    fetch('http://localhost:3000/api/projects', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/projects', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }

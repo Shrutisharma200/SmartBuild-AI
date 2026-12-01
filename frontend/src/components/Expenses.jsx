@@ -15,7 +15,7 @@ export default function Expenses() {
 
   // 2. Get Expenses
   useEffect(() => {
-    fetch('http://localhost:3000/api/expenses', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/expenses', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -32,7 +32,7 @@ export default function Expenses() {
         alert('Unable to load expenses.')
       })
 
-    fetch('http://localhost:3000/api/projects', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/projects', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -80,7 +80,7 @@ export default function Expenses() {
       if (editIndex !== null) {
 
         const response = await fetch(
-          `http://localhost:3000/api/expenses/${expenses[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/expenses/${expenses[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -103,7 +103,7 @@ export default function Expenses() {
 
       } else {
 
-        const response = await fetch('http://localhost:3000/api/expenses', {
+        const response = await fetch('https://smartbuild-ai-backend.onrender.com/api/expenses', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -133,7 +133,7 @@ export default function Expenses() {
   const handleDelete = async (index) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/expenses/${expenses[index]._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/expenses/${expenses[index]._id}`,
         {
           method: 'DELETE',
           headers: {

@@ -46,7 +46,7 @@ function Signup({ onLogin }) {
       }
 
       const response = await fetch(
-        'http://localhost:3000/api/auth/signup',
+        'https://smartbuild-ai-backend.onrender.com/api/auth/signup',
         {
           method: 'POST',
           body: formData

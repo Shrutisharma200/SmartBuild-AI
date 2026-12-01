@@ -16,7 +16,7 @@ export default function Contractors() {
 
   // 2. Get Contractors
   useEffect(() => {
-    fetch('http://localhost:3000/api/contractors', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/contractors', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -88,7 +88,7 @@ export default function Contractors() {
       if (editIndex !== null) {
 
         const response = await fetch(
-          `http://localhost:3000/api/contractors/${contractors[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/contractors/${contractors[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -111,7 +111,7 @@ export default function Contractors() {
 
       } else {
 
-        const response = await fetch('http://localhost:3000/api/contractors', {
+        const response = await fetch('https://smartbuild-ai-backend.onrender.com/api/contractors', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -141,7 +141,7 @@ export default function Contractors() {
   const handleDelete = async (index) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/contractors/${contractors[index]._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/contractors/${contractors[index]._id}`,
         {
           method: 'DELETE',
           headers: {

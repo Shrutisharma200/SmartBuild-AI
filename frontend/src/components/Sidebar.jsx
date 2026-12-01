@@ -21,7 +21,7 @@ export default function Sidebar({
 
     try {
       const response = await fetch(
-        'http://localhost:3000/api/auth/update-photo',
+        'https://smartbuild-ai-backend.onrender.com/api/auth/update-photo',
         {
           method: 'PUT',
           headers: {
@@ -105,7 +105,7 @@ export default function Sidebar({
           >
             {user?.photo ? (
               <img
-                src={`http://localhost:3000/uploads/${user.photo}`}
+                src={`https://smartbuild-ai-backend.onrender.com/uploads/${user.photo}`}
                 alt="Profile"
                 className="rounded-circle"
                 style={{

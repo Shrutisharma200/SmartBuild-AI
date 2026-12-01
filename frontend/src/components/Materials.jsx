@@ -13,7 +13,7 @@ export default function Materials() {
 
   // 2. Get Materials
   useEffect(() => {
-    fetch('http://localhost:3000/api/materials', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/materials', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -74,7 +74,7 @@ export default function Materials() {
     try {
       if (editIndex !== null) {
         const response = await fetch(
-          `http://localhost:3000/api/materials/${materials[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/materials/${materials[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -96,7 +96,7 @@ export default function Materials() {
         setMaterials(updatedMaterials)
 
       } else {
-        const response = await fetch('http://localhost:3000/api/materials', {
+        const response = await fetch('https://smartbuild-ai-backend.onrender.com/api/materials', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -126,7 +126,7 @@ export default function Materials() {
   const handleDelete = async (index) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/materials/${materials[index]._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/materials/${materials[index]._id}`,
         {
           method: 'DELETE',
           headers: {

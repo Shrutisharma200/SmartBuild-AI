@@ -1,8 +1,8 @@
 
 import { useState, useEffect, useRef } from 'react'
 
-const API = 'http://localhost:3000/api/document'
-const SERVER = 'http://localhost:3000'
+const API = 'https://smartbuild-ai-backend.onrender.com/api/document'
+const SERVER = 'https://smartbuild-ai-backend.onrender.com'
 
 export default function Documents() {
 

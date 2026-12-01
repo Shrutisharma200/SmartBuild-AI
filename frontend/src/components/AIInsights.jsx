@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-const API = "http://localhost:3000/api/ai"
+const API = "https://smartbuild-ai-backend.onrender.com/api/ai"
 
 const tools = [
     { id: "cost", title: "Cost Prediction", description: "Estimate construction cost", icon: "💰" },

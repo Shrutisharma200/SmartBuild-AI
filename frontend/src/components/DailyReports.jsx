@@ -14,7 +14,7 @@ export default function DailyReports() {
 
   // 2. Get Daily Reports
   useEffect(() => {
-    fetch('http://localhost:3000/api/daily-reports', {
+    fetch('https://smartbuild-ai-backend.onrender.com/api/daily-reports', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
@@ -56,7 +56,7 @@ export default function DailyReports() {
       setAiLoading(true)
 
       const response = await fetch(
-        'http://localhost:3000/api/ai/summarize-report',
+        'https://smartbuild-ai-backend.onrender.com/api/ai/summarize-report',
         {
           method: 'POST',
           headers: {
@@ -112,7 +112,7 @@ export default function DailyReports() {
       if (editIndex !== null) {
 
         const response = await fetch(
-          `http://localhost:3000/api/daily-reports/${reports[editIndex]._id}`,
+          `https://smartbuild-ai-backend.onrender.com/api/daily-reports/${reports[editIndex]._id}`,
           {
             method: 'PUT',
             headers: {
@@ -141,7 +141,7 @@ export default function DailyReports() {
       } else {
 
         const response = await fetch(
-          'http://localhost:3000/api/daily-reports',
+          'https://smartbuild-ai-backend.onrender.com/api/daily-reports',
           {
             method: 'POST',
             headers: {
@@ -179,7 +179,7 @@ export default function DailyReports() {
   const handleDelete = async (index) => {
     try {
       const response = await fetch(
-        `http://localhost:3000/api/daily-reports/${reports[index]._id}`,
+        `https://smartbuild-ai-backend.onrender.com/api/daily-reports/${reports[index]._id}`,
         {
           method: 'DELETE',
           headers: {

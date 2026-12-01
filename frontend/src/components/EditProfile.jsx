@@ -30,7 +30,7 @@ function EditProfile({
       setLoading(true)
 
       const response = await fetch(
-        'http://localhost:3000/api/auth/update-profile',
+        'https://smartbuild-ai-backend.onrender.com/api/auth/update-profile',
         {
           method: 'PUT',
           headers: {

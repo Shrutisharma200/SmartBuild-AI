@@ -35,7 +35,7 @@ function ChangePassword({ onPasswordChanged, onPasswordError }) {
       setLoading(true)
 
       const response = await fetch(
-        'http://localhost:3000/api/auth/change-password',
+        'https://smartbuild-ai-backend.onrender.com/api/auth/change-password',
         {
           method: 'PUT',
           headers: {
