@@ -12,11 +12,13 @@ const authRoutes = require('./routes/authRoutes')
 const aiRoutes = require('./routes/aiRoutes')
 const path = require('path')
   
-
 const app = express() 
-app.use(cors({
-    origin: process.env.CLIENT_URL || 'http://localhost:5173'
-}))
+const allowedOrigins = [
+  process.env.FRONTEND_URL,
+  'http://localhost:5173'
+];
+
+app.use(cors({ origin: allowedOrigins }));
 
 app.use(express.json())
 app.get('/', (req, res) => {
