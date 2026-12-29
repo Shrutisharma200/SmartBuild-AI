@@ -4,6 +4,12 @@ dns.setServers(['8.8.8.8', '1.1.1.1'])
 
 require('dotenv').config()
 
+const fs = require("fs")
+
+if (!fs.existsSync("uploads")) {
+    fs.mkdirSync("uploads")
+}
+
 const app = require('./src/app')
 const connectToDB = require('./src/config/database')
 
